@@ -1,0 +1,37 @@
+{
+  "name": "ai4life_be_skill_advice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev src/app.ts",
+    "worker": "ts-node src/workers/cvProcessingWorker.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.1.3",
+    "bullmq": "^5.0.0",
+    "chromadb": "^3.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.2",
+    "mammoth": "^1.6.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.6.0",
+    "pdf-parse": "^1.1.1",
+    "presidio-analyzer": "file:./stubs/presidio",
+    "presidio-anonymizer": "file:./stubs/presidio",
+    "uuid": "^9.0.0",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/multer": "^1.4.7",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}

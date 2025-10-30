@@ -1,0 +1,39 @@
+{
+    "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Angular",
+        "Node.js",
+        "Express",
+        "Python",
+        "Django",
+        "Flask",
+        "Java",
+        "Spring Boot",
+        "Go",
+        "Gin",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Git",
+        "GraphQL"
+    ],
+    "categories": [
+        "frontend",
+        "backend",
+        "fullstack",
+        "devops",
+        "data",
+        "mobile",
+        "ai"
+    ]
+}
